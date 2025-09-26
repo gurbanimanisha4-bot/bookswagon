@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 450,
+    "category": "Self-help",
+    "image": "https://covers.openlibrary.org/b/id/10523353-L.jpg",
+    "description": "Tiny changes, remarkable results — habit building explained."
+  },
+  {
+    "id": "2",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "price": 550,
+    "category": "Self-help",
+    "image": "https://covers.openlibrary.org/b/id/8370226-L.jpg",
+    "description": "Focus without distraction for maximum productivity."
+  },
+  {
+    "id": "3",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "price": 499,
+    "category": "Business",
+    "image": "https://covers.openlibrary.org/b/id/8228691-L.jpg",
+    "description": "How to drive a startup: validated learning and rapid experiments."
+  },
+  {
+    "id": "4",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 799,
+    "category": "Technology",
+    "image": "https://covers.openlibrary.org/b/id/7109866-L.jpg",
+    "description": "A handbook of agile software craftsmanship and readable code."
+  },
+  {
+    "id": "5",
+    "title": "You Don't Know JS (Yet)",
+    "author": "Kyle Simpson",
+    "price": 599,
+    "category": "Technology",
+    "image": "https://covers.openlibrary.org/b/id/8231853-L.jpg",
+    "description": "A deep dive into core mechanisms of JavaScript."
+  },
+  {
+    "id": "6",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "price": 299,
+    "category": "Fiction",
+    "image": "https://covers.openlibrary.org/b/id/8091016-L.jpg",
+    "description": "A fable about following your dream, full of magical realism."
+  },
+  {
+    "id": "7",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "price": 699,
+    "category": "History",
+    "image": "https://covers.openlibrary.org/b/id/8169253-L.jpg",
+    "description": "A brief history of humankind — wide scope and great insights."
+  },
+  {
+    "id": "8",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "price": 749,
+    "category": "Technology",
+    "image": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+    "description": "Practical advice for software craftsmanship and career growth."
+  },
+  {
+    "id": "9",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "price": 350,
+    "category": "Business",
+    "image": "https://covers.openlibrary.org/b/id/8670822-L.jpg",
+    "description": "Personal finance lessons & mindset for wealth building."
+  },
+  {
+    "id": "10",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "price": 399,
+    "category": "Fiction",
+    "image": "https://covers.openlibrary.org/b/id/6979861-L.jpg",
+    "description": "A classic fantasy adventure that inspired a generation."
+  }
+]
